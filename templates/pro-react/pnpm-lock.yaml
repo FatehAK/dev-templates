@@ -7,7 +7,7 @@ specifiers:
   '@linaria/core': ^4.5.4
   '@linaria/react': ^4.5.4
   '@linaria/vite': ^4.5.4
-  '@rollup/plugin-strip': ^3.0.4
+  '@rollup/plugin-strip': ^3.1.0
   '@stylelint/postcss-css-in-js': ^0.38.0
   '@types/react': ^18.3.32
   '@types/react-dom': ^18.3.7
@@ -75,7 +75,7 @@ devDependencies:
   '@linaria/core': 4.5.4
   '@linaria/react': 4.5.4_react@18.3.1
   '@linaria/vite': 4.5.4_iktcypr4griam724pxtke2vz3y
-  '@rollup/plugin-strip': 3.0.4
+  '@rollup/plugin-strip': 3.1.0
   '@stylelint/postcss-css-in-js': 0.38.0_yixowpha4xaqbqzhqywudqzuii
   '@types/react': 18.3.32
   '@types/react-dom': 18.3.7_@types+react@18.3.32
@@ -2654,11 +2654,11 @@ packages:
       rollup: 4.70.0
     dev: true
 
-  /@rollup/plugin-strip/3.0.4:
-    resolution: {integrity: sha512-LDRV49ZaavxUo2YoKKMQjCxzCxugu1rCPQa0lDYBOWLj6vtzBMr8DcoJjsmg+s450RbKbe3qI9ZLaSO+O1oNbg==}
+  /@rollup/plugin-strip/3.1.0:
+    resolution: {integrity: sha512-4P9L9cYpndeVT1EUxujbN9+7PDZtQcKUxLLGMU0KvXkghS+yva0tCZ92c14P9qiU1/tv873Ji4PvUOW0IQuFlw==}
     engines: {node: '>=14.0.0'}
     peerDependencies:
-      rollup: ^1.20.0||^2.0.0||^3.0.0||^4.0.0
+      rollup: ^1.20.0||^2.0.0||^3.0.0||^4.0.0||^5.0.0
     peerDependenciesMeta:
       rollup:
         optional: true

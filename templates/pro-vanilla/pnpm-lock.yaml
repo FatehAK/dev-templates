@@ -4,7 +4,7 @@ specifiers:
   '@commitlint/cli': ^17.8.1
   '@html-eslint/eslint-plugin': ^0.69.0
   '@html-eslint/parser': ^0.69.0
-  '@rollup/plugin-strip': ^3.0.4
+  '@rollup/plugin-strip': ^3.1.0
   '@vitejs/plugin-legacy': ^4.1.1
   browserslist-to-esbuild: ^1.2.0
   change-case: ^4.1.2
@@ -52,7 +52,7 @@ devDependencies:
   '@commitlint/cli': 17.8.1
   '@html-eslint/eslint-plugin': 0.69.0_eslint@8.57.1
   '@html-eslint/parser': 0.69.0
-  '@rollup/plugin-strip': 3.0.4
+  '@rollup/plugin-strip': 3.1.0
   '@vitejs/plugin-legacy': 4.1.1_terser@5.51.4+vite@4.5.14
   browserslist-to-esbuild: 1.2.0
   change-case: 4.1.2
@@ -2413,11 +2413,11 @@ packages:
       rollup: 4.70.0
     dev: true
 
-  /@rollup/plugin-strip/3.0.4:
-    resolution: {integrity: sha512-LDRV49ZaavxUo2YoKKMQjCxzCxugu1rCPQa0lDYBOWLj6vtzBMr8DcoJjsmg+s450RbKbe3qI9ZLaSO+O1oNbg==}
+  /@rollup/plugin-strip/3.1.0:
+    resolution: {integrity: sha512-4P9L9cYpndeVT1EUxujbN9+7PDZtQcKUxLLGMU0KvXkghS+yva0tCZ92c14P9qiU1/tv873Ji4PvUOW0IQuFlw==}
     engines: {node: '>=14.0.0'}
     peerDependencies:
-      rollup: ^1.20.0||^2.0.0||^3.0.0||^4.0.0
+      rollup: ^1.20.0||^2.0.0||^3.0.0||^4.0.0||^5.0.0
     peerDependenciesMeta:
       rollup:
         optional: true
